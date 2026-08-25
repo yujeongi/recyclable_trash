@@ -1,0 +1,6 @@
+Version,best.pt,Size_MB
+V2,/content/drive/MyDrive/Jetson_Waste_Project/general_trash4/v2/training_runs/general_trash4_v2_yolo11n_20260810_140932/best.pt,5.217615127563477
+V2.1,/content/drive/MyDrive/Jetson_Waste_Project/general_trash4/v2_1/training_runs/general_trash4_v21_yolo11n_20260811_002234/best.pt,5.225976943969727
+V2.2,/content/drive/MyDrive/Jetson_Waste_Project/general_trash4/v2_2/training_runs/general_trash4_v22_logitech_domain_adapt_20260811_012858/best.pt,5.218164443969727
+V2.3,/content/drive/MyDrive/Jetson_Waste_Project/general_trash4/v2_3/training_runs/general_trash4_v23_sponge_hard_20260811_054112/best.pt,5.216943740844727
+V2.4,/content/drive/MyDrive/Jetson_Waste_Project/general_trash4/v2_4/training_runs/general_trash4_v24_toothbrush_razor/weights/best.pt,5.223718643188477

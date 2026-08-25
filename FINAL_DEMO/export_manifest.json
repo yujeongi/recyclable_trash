@@ -1,0 +1,64 @@
+[
+  {
+    "source_pt": "recycle.pt",
+    "source_sha256": "C3AF2BA46D757FD2DC05D335A7AB89042003C47B9FE3CCE41586E226B154486C",
+    "onnx": "recycle.onnx",
+    "onnx_sha256": "17ECD81C6E2F6991D32BDCE2BF855A74F2F194D78A794F25ADEA0D4D9640FEA7",
+    "onnx_size_mib": 139.44,
+    "input_shape": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "output_shape": [
+      1,
+      25200,
+      14
+    ],
+    "classes": [
+      "c_1",
+      "c_2",
+      "c_3",
+      "c_4",
+      "c_5",
+      "c_6",
+      "c_7",
+      "c_8",
+      "c_9"
+    ],
+    "nms_embedded": false,
+    "opset": 12
+  },
+  {
+    "source_pt": "trash.pt",
+    "source_sha256": "65F5FD66C81021846DAF46CFD67C364265B7D6BBD68D6A7A30BCAFA497F74E18",
+    "onnx": "trash.onnx",
+    "onnx_sha256": "1C858174F166340FBFDF6485763F98327BE803DE63DD3E83B47C159F4C629953",
+    "onnx_size_mib": 139.44,
+    "input_shape": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "output_shape": [
+      1,
+      25200,
+      14
+    ],
+    "classes": [
+      "c_1",
+      "c_2",
+      "c_3",
+      "c_4",
+      "c_5",
+      "c_6",
+      "c_7",
+      "c_8",
+      "c_9"
+    ],
+    "nms_embedded": false,
+    "opset": 12
+  }
+]

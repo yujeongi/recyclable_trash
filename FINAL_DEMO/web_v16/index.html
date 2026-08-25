@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>V16dp Waste Sorting AI</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">V16dp</span>
+        <div>
+          <h1>Waste Sorting AI</h1>
+          <p>Jetson Orin Nano · Internal LAN</p>
+        </div>
+      </div>
+      <div class="connection"><span id="live-dot" class="dot"></span><span id="service">STARTING</span></div>
+    </header>
+
+    <section class="grid">
+      <article class="video-card">
+        <img id="stream" src="/stream.mjpg" alt="V16dp live inference stream">
+        <div id="stream-error" class="stream-error hidden">영상 연결을 기다리는 중입니다.</div>
+      </article>
+
+      <section class="card objects">
+        <div class="section-heading"><h2>Objects</h2><span id="object-total">0</span></div>
+        <div id="object-list" class="object-list"><p class="empty">검출된 물체가 없습니다.</p></div>
+      </section>
+
+      <aside class="sidebar">
+        <section id="decision-card" class="card decision ready">
+          <span class="eyebrow">CURRENT RESULT</span>
+          <strong id="decision">READY</strong>
+        </section>
+
+        <section id="label-action-card" class="card label-action hidden">
+          <span class="eyebrow">PET / PLASTIC LABEL</span>
+          <strong id="label-action">CHECK LABEL</strong>
+          <span id="label-action-detail" class="action-detail"></span>
+        </section>
+
+        <section id="dent-status-card" class="card dent-status no-container">
+          <span class="eyebrow">CAN / PET DENT</span>
+          <div id="dent-status-list" class="dent-status-list">
+            <span class="dent-empty">NO CONTAINER</span>
+          </div>
+        </section>
+
+        <section class="card metrics">
+          <div><span>FPS</span><strong id="fps">0.0</strong></div>
+          <div><span>처리시간</span><strong id="latency">0.0 ms</strong></div>
+          <div><span>프레임</span><strong id="frame-id">0</strong></div>
+        </section>
+
+        <section class="card counts">
+          <h2>Detection Summary</h2>
+          <div class="count-row general"><span>일반쓰레기</span><strong id="general-count">0</strong></div>
+          <div class="count-row recycle"><span>재활용</span><strong id="recycle-count">0</strong></div>
+        </section>
+
+      </aside>
+    </section>
+
+    <footer>
+      <span id="address"></span>
+      <span>V16dp UI · V15 LOGIC · BOTH + UNION · GT4 V2.3 · MULTIHEAD</span>
+    </footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

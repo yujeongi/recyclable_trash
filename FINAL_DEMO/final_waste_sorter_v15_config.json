@@ -1,0 +1,90 @@
+{
+  "version": "V15",
+  "models": {
+    "gt4": "engines/general_trash4_v23_fp16.engine",
+    "recycle": "engines/recycle_fp16.engine",
+    "trash": "engines/trash_fp16.engine",
+    "state": "engines/multihead_fp16.engine",
+    "manifest": "export_manifest.json",
+    "class_map": "class_map_ko.json"
+  },
+  "camera": {
+    "index": 0,
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "fourcc": "MJPG"
+  },
+  "display": {
+    "width": 1280,
+    "height": 720,
+    "fullscreen": false,
+    "debug": false
+  },
+  "inference": {
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou": 0.45,
+    "cross_model_iou": 0.50,
+    "warmup": 3
+  },
+  "aihub": {
+    "mode": "both",
+    "ensemble": "union"
+  },
+  "decision": {
+    "gt4": "GENERAL_TRASH",
+    "aihub_union": "RECYCLABLE",
+    "no_object": "READY"
+  },
+  "state_model": {
+    "enabled": true,
+    "confidence": 0.60,
+    "label_classes": ["PET", "plastic"],
+    "dent_classes": ["can", "PET"]
+  },
+  "model_names": {
+    "gt4": [
+      "mask",
+      "toothbrush",
+      "sponge",
+      "disposable_razor"
+    ],
+    "recycle": [
+      "c_1",
+      "c_2",
+      "c_3",
+      "c_4",
+      "c_5",
+      "c_6",
+      "c_7",
+      "c_8",
+      "c_9"
+    ],
+    "trash": [
+      "c_1",
+      "c_2",
+      "c_3",
+      "c_4",
+      "c_5",
+      "c_6",
+      "c_7",
+      "c_8",
+      "c_9"
+    ]
+  },
+  "gt4": {
+    "base_conf": 0.10,
+    "thresholds": {
+      "mask": 0.55,
+      "toothbrush": 0.30,
+      "sponge": 0.15,
+      "disposable_razor": 0.30
+    },
+    "temporal": {
+      "window_size": 5,
+      "min_votes": 3,
+      "hold_sec": 0.70
+    }
+  }
+}

@@ -1,0 +1,38 @@
+# Datasets and labeling sessions
+datasets/
+dataset/
+label_img/
+images/
+labels/
+
+# Model artifacts
+engines/
+weights/
+models/
+*.engine
+*.pt
+*.pth
+*.onnx
+
+# Archives and executables
+*.zip
+*.7z
+*.tar
+*.gz
+*.exe
+
+# Runtime and local environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.log
+logs/*
+!logs/.gitkeep
+
+# IDE and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

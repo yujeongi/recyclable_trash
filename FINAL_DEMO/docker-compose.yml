@@ -1,0 +1,30 @@
+name: waste-sorter-final-demo
+
+services:
+  demo-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        BASE_IMAGE: ${FINAL_BASE_IMAGE:-nvcr.io/nvidia/l4t-tensorrt:r10.3.0-runtime}
+    image: final-demo-waste-sorter:latest
+    container_name: final-demo-waste-sorter
+    runtime: nvidia
+    network_mode: host
+    devices:
+      - /dev/video0:/dev/video0
+    volumes:
+      - ./logs:/app/logs
+    environment:
+      PYTHONUNBUFFERED: "1"
+      PYTHONNOUSERSITE: "1"
+      TZ: Asia/Seoul
+    shm_size: 256m
+    restart: unless-stopped
+    command:
+      - python3
+      - web_waste_sorter_v16.py
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8088"
